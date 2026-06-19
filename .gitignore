@@ -1,0 +1,71 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+.nyc_output/
+
+# Next.js
+.next/
+out/
+dist/
+build/
+
+# Production
+.env.local
+.env.*.local
+.env.production.local
+
+# Environment variables
+.env
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+.vscode-test
+launch.json
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Miscellaneous
+.cache/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+# ML/Data (if these are generated or confidential)
+# Uncomment if needed:
+# *.joblib
+# *.pkl
+# *.csv
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
